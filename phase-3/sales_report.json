@@ -1,0 +1,16 @@
+[
+  {
+    "product": "Laptop",
+    "category": "Electronics",
+    "price": 999.99,
+    "quantity": 5,
+    "sales_rep": "Alice"
+  },
+  {
+    "product": "Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "quantity": 20,
+    "sales_rep": "Bob"
+  }
+]

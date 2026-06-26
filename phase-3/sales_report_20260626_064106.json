@@ -1,0 +1,27 @@
+{
+  "total_revenue": 12449.5,
+  "category_totals": {
+    "Electronics": 9199.52,
+    "Furniture": 2850.0,
+    "Office": 399.98
+  },
+  "best_product": {
+    "Laptop": 4999.95
+  },
+  "sales_rep_performance": {
+    "Alice": 7549.799999999999,
+    "Bob": 2099.8,
+    "Charlie": 2799.9
+  },
+  "top_sales": {
+    "Laptop": 4999.95,
+    "Mouse": 599.8,
+    "Desk": 1350.0,
+    "Monitor": 2399.92,
+    "Chair": 1500.0,
+    "Keyboard": 1199.85,
+    "Printer": 399.98
+  },
+  "total_products": 7,
+  "generated_at": "2026-06-26T06:41:06.277593"
+}

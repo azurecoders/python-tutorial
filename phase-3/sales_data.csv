@@ -1,0 +1,8 @@
+product,category,price,quantity,sales_rep
+Laptop,Electronics,999.99,5,Alice
+Mouse,Electronics,29.99,20,Bob
+Desk,Furniture,450.0,3,Alice
+Monitor,Electronics,299.99,8,Charlie
+Chair,Furniture,250.0,6,Bob
+Keyboard,Electronics,79.99,15,Alice
+Printer,Office,199.99,2,Charlie

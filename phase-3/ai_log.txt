@@ -1,0 +1,10 @@
+==================================================
+Prompt: What is JavaScript?
+Response: JavaScript is a language which can work on both client side and server side
+Timestamp: 2026-06-26 01:11:27.047396
+==================================================
+==================================================
+Prompt: What is JavaScript?
+Response: JavaScript is a language which can work on both client side and server side
+Timestamp: 2026-06-26 01:11:31.274360
+==================================================
